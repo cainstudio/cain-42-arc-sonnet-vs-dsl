@@ -6,8 +6,12 @@
   "attempted": 150,
   "answered": 68,
   "parseable": 34,
-  "correct": 0,
-  "spend_usd": 1.611858
+  "correct": 29,
+  "spend_usd": 1.611858,
+  "parseable_accuracy": 0.852941,
+  "lower_bound_attempted": 0.193333,
+  "lower_bound_answered": 0.426471,
+  "run_recorded_correct": 0
  },
  "e280_dsl": {
   "solved": 4,
@@ -19,5 +23,5 @@
   "e280_solved_on_answered": 3
  },
  "status": "DESCRIPTIVE_NOT_A_BENCHMARK",
- "note": "Sonnet had 82 credit-blocked tasks and 26 truncated answers; 0/34 is not a fair model score. The comparison is descriptive only."
+ "note": "Corrected: 29/34 parseable Sonnet answers are exact. The run recorded 0 due to a grid-row/test-pair scoring bug. The model arm remains credit-blocked (82) and truncated (26); this is not a full benchmark."
 }

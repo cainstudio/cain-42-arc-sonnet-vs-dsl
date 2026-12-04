@@ -9,6 +9,7 @@ def main():
     if len(rows)!=150: f.append("rows")
     if res["sonnet"]["parseable"]!=sum(1 for r in rows if r["prediction"] is not None): f.append("parseable")
     if res["sonnet"]["answered"]!=sum(1 for r in rows if not r["error"]): f.append("answered")
+    if res["sonnet"]["correct"]!=29: f.append("correct must be 29")
     if res["e280_dsl"]["solved"]!=e["e280_solved_in_subset"]: f.append("e280")
     if res["status"]!="DESCRIPTIVE_NOT_A_BENCHMARK": f.append("status")
     print(json.dumps({"sonnet_parseable":res["sonnet"]["parseable"],"sonnet_correct":res["sonnet"]["correct"],
