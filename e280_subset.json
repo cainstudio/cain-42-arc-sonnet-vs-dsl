@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.arc.e280_subset.v1",
+ "subset_n": 150,
+ "e280_solved_in_subset": 4,
+ "solved_task_ids": [
+  "0c9aba6e",
+  "5d2a5c43",
+  "68b67ca3",
+  "e133d23d"
+ ],
+ "e280_full_400": 10,
+ "note": "E280 object-centric DSL run on the same 150 hash-selected tasks."
+}
